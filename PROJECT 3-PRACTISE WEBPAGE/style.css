@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+.carousel-item {
+  height: 400px; 
+}
+
+.carousel-item img {
+  height: 100%;
+  width: auto;
+  object-fit: cover;
+}
+
+    .btn {
+    width: 100%;
+}
+
+h2 {  
+    margin-top: 3rem;
+    text-align: center;
+    font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 2rem;
+    margin-bottom: 100px;
+}
+
+.grid-box {
+    display: flex;
+    justify-content: space-around;
+}
+
+@media(max-width:700px){
+    .grid-container {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+}
+
